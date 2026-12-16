@@ -1,5 +1,9 @@
 # Qiraat Word release notes
 
+## 0.4.23
+
+Adds 17 Warsh word forms on page 003 and shares applicable forms with 11 other readings. Improves baseline alignment and right-to-left word order in Word. Page 003 is for review. Unmapped words still use Hafs. Contact your provider for the private installer.
+
 ## 0.4.21
 
 - Check for updates from the Word ribbon. Automatic checks can be disabled in Settings.
