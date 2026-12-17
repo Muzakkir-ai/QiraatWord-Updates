@@ -1,5 +1,9 @@
 # Qiraat Word release notes
 
+## 0.4.42
+
+Warsh review coverage for Juz 23-30 and corrected artwork. Activated users on older versions can get this update from https://mushaf-studio.vercel.app/QiraatWord-Update.exe on their activated Windows account. The helper asks before sending your request code and activation signature to verify access. Close Word before running Setup. From 0.4.42 onward, use Check for updates in Word to download future releases.
+
 ## 0.4.23
 
 Adds 17 Warsh word forms on page 003 and shares applicable forms with 11 other readings. Improves baseline alignment and right-to-left word order in Word. Page 003 is for review. Unmapped words still use Hafs. Contact your provider for the private installer.
