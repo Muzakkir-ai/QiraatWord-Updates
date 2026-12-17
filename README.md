@@ -1,5 +1,9 @@
 # Qiraat Word release notes
 
+## 0.4.46
+
+Warsh now includes Juz 21 and 22, starting at 29:46. Adds 627 word forms across pages 402–441. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
+
 ## 0.4.45
 
 Warsh 0.4.45 corrects five words on pages 477, 479, 480, 481 and 484 in QIR037 and QIR038. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
