@@ -1,5 +1,9 @@
 # Qiraat Word release notes
 
+## 0.4.48
+
+Adds Warsh Juz 19 and 20 with 649 word forms, starting at 25:21. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
+
 ## 0.4.47
 
 Corrects 38 Warsh word outlines in Juz 27–30 and uses the base glyph at 53:50:3. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
