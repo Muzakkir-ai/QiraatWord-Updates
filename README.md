@@ -1,5 +1,9 @@
 # Qiraat Word release notes
 
+## 0.4.44
+
+Updates Warsh artwork in Juz 23 and 24. Keeps the original Hafs Yasin glyph in 37:130 and the separate an glyph in 40:26. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
+
 ## 0.4.43
 
 Corrects nine Warsh words on pages 442, 444, 462 and 463, including missing dots, tanween and a taqleel mark. Close Word before running Setup. For versions before 0.4.42, run https://mushaf-studio.vercel.app/QiraatWord-Update.exe on the activated Windows account.
